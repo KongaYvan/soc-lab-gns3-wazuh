@@ -1,0 +1,11 @@
+# Fichiers locaux et de travail, jamais publiés
+journal.md
+*.bak*
+*.vmx
+*.ova
+*.qcow2
+*.gns3
+pass.txt
+.env
+Thumbs.db
+desktop.ini
